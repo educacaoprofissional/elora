@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "author": "Elora — Profa. Me. Mônica Nascimento",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led0",
+      "top": -100,
+      "left": 0,
+      "attrs": {
+        "color": "red",
+        "label": "1"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r0",
+      "top": -40,
+      "left": 0,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -100,
+      "left": 55,
+      "attrs": {
+        "color": "red",
+        "label": "2"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -40,
+      "left": 55,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -100,
+      "left": 110,
+      "attrs": {
+        "color": "red",
+        "label": "3"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -40,
+      "left": 110,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": -100,
+      "left": 165,
+      "attrs": {
+        "color": "red",
+        "label": "4"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": -40,
+      "left": 165,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led4",
+      "top": -100,
+      "left": 220,
+      "attrs": {
+        "color": "red",
+        "label": "5"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": -40,
+      "left": 220,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led5",
+      "top": -100,
+      "left": 275,
+      "attrs": {
+        "color": "red",
+        "label": "6"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r5",
+      "top": -40,
+      "left": 275,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:5V",
+      "r0:1",
+      "red",
+      []
+    ],
+    [
+      "r0:2",
+      "led0:A",
+      "red",
+      []
+    ],
+    [
+      "led0:C",
+      "uno:2",
+      "purple",
+      []
+    ],
+    [
+      "uno:5V",
+      "r1:1",
+      "red",
+      []
+    ],
+    [
+      "r1:2",
+      "led1:A",
+      "red",
+      []
+    ],
+    [
+      "led1:C",
+      "uno:3",
+      "purple",
+      []
+    ],
+    [
+      "uno:5V",
+      "r2:1",
+      "red",
+      []
+    ],
+    [
+      "r2:2",
+      "led2:A",
+      "red",
+      []
+    ],
+    [
+      "led2:C",
+      "uno:4",
+      "purple",
+      []
+    ],
+    [
+      "uno:5V",
+      "r3:1",
+      "red",
+      []
+    ],
+    [
+      "r3:2",
+      "led3:A",
+      "red",
+      []
+    ],
+    [
+      "led3:C",
+      "uno:5",
+      "purple",
+      []
+    ],
+    [
+      "uno:5V",
+      "r4:1",
+      "red",
+      []
+    ],
+    [
+      "r4:2",
+      "led4:A",
+      "red",
+      []
+    ],
+    [
+      "led4:C",
+      "uno:6",
+      "purple",
+      []
+    ],
+    [
+      "uno:5V",
+      "r5:1",
+      "red",
+      []
+    ],
+    [
+      "r5:2",
+      "led5:A",
+      "red",
+      []
+    ],
+    [
+      "led5:C",
+      "uno:7",
+      "purple",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always",
+    "newline": "lf"
+  }
+}
