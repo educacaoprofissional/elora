@@ -31,6 +31,7 @@ function setMessage(text, speakIt=false){
 }
 function speak(text, opts={}){
   document.getElementById("eloraMusic")?.pause();
+  if (window.eloraStopOfficialMusic) window.eloraStopOfficialMusic();
   if(!("speechSynthesis" in window) || !String(text).trim()) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(String(text));
@@ -347,3 +348,11 @@ if("serial" in navigator){
     if(port && e.target===port && !disconnecting) await disconnectSerial();
   });
 }
+
+// Reprodução oficial opcional: não inicia automaticamente e é interrompida durante fala.
+(() => {
+ const btn=document.getElementById('loadOfficialMusic'), panel=document.getElementById('officialMusic');
+ if(!btn||!panel)return;
+ window.eloraStopOfficialMusic=()=>{panel.replaceChildren();panel.hidden=true;btn.setAttribute('aria-expanded','false');btn.textContent='▶ Ouvir música';};
+ btn.addEventListener('click',()=>{if(!panel.hidden){window.eloraStopOfficialMusic();return;}const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/QDYfEBY9NM4?autoplay=1';frame.title='Let It Be — The Beatles, gravação oficial';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;panel.append(frame);panel.hidden=false;btn.setAttribute('aria-expanded','true');btn.textContent='■ Parar música';});
+})();
