@@ -40,3 +40,11 @@
 
 /* V9 — homenagem na abertura */
 .v9-opening{margin:0 0 24px;min-height:420px}.v9-opening .tribute-art img{object-position:70% center}.v9-opening .tribute-copy h2{font-size:clamp(2.1rem,4vw,3.7rem)}.v9-opening .tribute-copy p{line-height:1.6}.v9-opening+.hero{min-height:0!important;padding-block:30px}
+
+/* V10: homenagem realmente dentro do cabeçalho, antes do menu e conteúdo. */
+.topbar > .v10-header-inspiration{flex:0 0 100%;width:100%;max-width:1500px;margin:0 auto;min-height:0;padding:clamp(18px,3vw,38px);gap:clamp(16px,3vw,36px)}
+:root:not([data-contrast="high"]) .topbar > .v10-header-inspiration{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);background:linear-gradient(110deg,#28071eb8,#750e4a78);min-height:0}
+.v10-header-inspiration .tribute-art{min-height:0;max-height:320px}.v10-header-inspiration .tribute-art img{max-height:320px;object-position:70% center}.v10-header-inspiration .tribute-copy h2{font-size:clamp(1.9rem,3.5vw,3.2rem)}
+:root:not([data-contrast="high"]) #view-home > .hero{min-height:0;padding-block:30px}
+:root[data-contrast="high"] .v10-header-inspiration{color:#000;background:#fff}
+@media(max-width:850px){:root:not([data-contrast="high"]) .topbar > .v10-header-inspiration{grid-template-columns:1fr}.v10-header-inspiration .tribute-art{grid-column:1;grid-row:2;max-height:240px}.v10-header-inspiration .tribute-art img{max-height:240px}}
