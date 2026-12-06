@@ -184,3 +184,17 @@ h1{margin:0;font-size:clamp(2.8rem,6vw,5.2rem);line-height:.95}
 :root[data-contrast="high"] .tribute-art{display:none}:root[data-contrast="high"] .tribute-play{background:#000;color:#fff;box-shadow:none}:root[data-contrast="high"] .tribute-v5 .section-kicker{color:#000!important}
 @media(max-width:950px){:root:not([data-contrast="high"]) .tribute-v5{grid-template-columns:1fr}.tribute-v5 .tribute-art{grid-column:1;grid-row:2;min-height:200px}.tribute-v5 .tribute-copy{grid-row:1}}
 @media(prefers-reduced-motion:reduce){.tribute-art span{animation:none!important}.tribute-play:hover{transform:none}}
+
+/* V6 — constelação de pontos e notas: decoração, não notação musical Braille. */
+.elora-atmosphere{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;isolation:isolate;background:radial-gradient(ellipse at 80% 15%,#ae17684d,transparent 50%),radial-gradient(ellipse at 10% 90%,#a3126c38,transparent 48%)}
+.elora-float{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:auto;opacity:var(--o);filter:drop-shadow(0 0 7px #ff69bd) drop-shadow(0 0 15px #f347a2);transform:translate(-50%,-50%) rotate(var(--r));animation:eloraDrift var(--t) var(--d) ease-in-out infinite alternate;overflow:visible}
+@keyframes eloraDrift{0%{transform:translate(-50%,-50%) rotate(var(--r))}100%{transform:translate(calc(-50% + 22px),calc(-50% - 60px)) rotate(calc(var(--r) + 14deg))}}
+body>.topbar,body>.layout,body>.lab-main{position:relative;z-index:1}
+:root:not([data-contrast="high"]) body{background:linear-gradient(145deg,#27071d,#64113d 55%,#350a2a)}
+:root:not([data-contrast="high"]) .sidebar{background:#fff7fbeF;border-radius:0 24px 24px 0}
+:root:not([data-contrast="high"]) .main,:root:not([data-contrast="high"]) .lab-main{background:#fff3f8e8;border-radius:0 0 26px 26px}
+:root:not([data-contrast="high"]) .hero,:root:not([data-contrast="high"]) .inspiration{background:radial-gradient(ellipse at 90% 0%,#a7197477,transparent 58%),linear-gradient(135deg,#26071eea,#630d48e8);}
+:root[data-contrast="high"] .elora-atmosphere,:root[data-effects="off"] .elora-atmosphere{display:none}
+:root[data-effects="off"] .music-notes,:root[data-effects="off"] .hero .braille-cell,:root[data-effects="off"] .tribute-art span{animation:none!important}
+@media(prefers-reduced-motion:reduce){.elora-atmosphere{display:none}.elora-float{animation:none!important}}
+@media(max-width:700px){.elora-float:nth-child(n+16){display:none}.elora-float{width:calc(var(--s)*.65)} }
