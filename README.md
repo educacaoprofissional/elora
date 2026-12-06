@@ -29,7 +29,20 @@ Créditos de contribuição não constituem declaração de titularidade patrimo
 
 
 ### Trilha instrumental
-A página inicial inclui uma melodia original sintetizada com timbre de teclado. Não é a gravação da estudante. A reprodução é opcional e pausada durante a fala da plataforma.
 
 ### Homenagem musical
-A seção “A melodia que nos inspira” faz referência a **Let It Be — The Beatles (1970)**, interpretada ao teclado por Elora. O áudio de fundo é independente da apresentação. A gravação e a fotografia da estudante não são redistribuídas neste repositório.
+
+A homenagem musical utiliza um player incorporado da faixa oficial Let It Be — The Beatles, via YouTube, com início voluntário e parada durante as instruções faladas. A reprodução depende da disponibilidade do serviço externo. A arte digital inspirada na fotografia da estudante foi incluída mediante autorização informada pela orientadora. A gravação da estudante não é redistribuída.
+
+## V6 — Constelação musical
+Camada decorativa de notas formadas por pontos luminosos e células inspiradas no Braille. Não representa transcrição musical Braille. Efeitos opcionais, desativados em alto contraste e com preferência por movimento reduzido.
+
+## V7 — Cenário cinematográfico
+Arte autorizada em fundo fixo animado por CSS, com notas decorativas em canvas, controle de efeitos e player oficial opcional. A animação não é um arquivo de vídeo nem representa notação musical Braille.
+
+
+### V8 — acabamento visual
+Painel físico em bordô, créditos discretos no rodapé e player oficial com volume inicial de 15% e repetição contínua após ativação. A reprodução depende do YouTube e das permissões do navegador.
+
+## V9 — abertura musical e célula 3D
+Homenagem no início da página principal, mantendo o player oficial. Laboratório com representação SVG tridimensional da caixa e seis pinos animados, sincronizados com os estados de exploração, pulso e parada. A caixa é uma representação visual, não um modelo mecânico validado.
