@@ -157,3 +157,22 @@ h1{margin:0;font-size:clamp(2.8rem,6vw,5.2rem);line-height:.95}
 :root[data-contrast="high"] .topbar{background:#000}.serial-details pre{max-width:100%}
 @media(max-width:780px){.brand h1{font-size:3rem}.tagline{font-size:.95rem}.hero .braille-cell{margin:auto}.sidebar{padding:14px}.action-card{grid-template-columns:50px 1fr}.action-number{width:46px;height:46px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Elora V3 — identidade cinematográfica, com movimento reduzido respeitado */
+.inspiration{position:relative;overflow:hidden;margin:26px 0;padding:clamp(24px,4vw,45px);border:2px solid var(--border);border-radius:28px;display:grid;gap:14px;background:var(--surface)}.inspiration h2{margin:.2em 0;font-size:clamp(1.5rem,3vw,2.6rem)}.inspiration p{max-width:65ch}.inspiration audio{width:min(100%,480px);position:relative}.music-credit{font-size:.85rem}.music-notes{position:absolute;right:3%;top:0;font-size:clamp(2rem,7vw,6rem);opacity:.17;pointer-events:none;animation:eloraFloat 7s ease-in-out infinite}.inspiration>div:not(.music-notes){position:relative}
+:root:not([data-contrast="high"]) body{background:radial-gradient(ellipse at 80% 10%,#f4b5d8 0,transparent 40%),linear-gradient(135deg,#f8e4ef,#fef8fb)}
+:root:not([data-contrast="high"]) .topbar{background:linear-gradient(110deg,#24091e,#680b3d 55%,#a81765);box-shadow:0 10px 30px #530c4355;border-bottom:2px solid #f29aca}
+:root:not([data-contrast="high"]) .hero,:root:not([data-contrast="high"]) .inspiration{background:radial-gradient(ellipse at 95% 5%,#8e176b 0,transparent 55%),linear-gradient(130deg,#24091e,#510e45 85%);color:#fff;border:1px solid #d86ba8;box-shadow:0 22px 55px #650b3e45;position:relative;overflow:hidden}
+:root:not([data-contrast="high"]) .hero h2,:root:not([data-contrast="high"]) .hero p,:root:not([data-contrast="high"]) .inspiration p,:root:not([data-contrast="high"]) .inspiration h2{color:#fff0fa}
+:root:not([data-contrast="high"]) .hero .section-kicker,:root:not([data-contrast="high"]) .inspiration .section-kicker{color:#ffb9e0}
+:root:not([data-contrast="high"]) .hero .braille-cell{background:linear-gradient(145deg,#af297b,#4d0b40);border:1px solid #ef9ccd;box-shadow:0 0 55px #e752a777,inset 0 0 28px #250820;animation:eloraFloat 7s ease-in-out infinite}
+:root:not([data-contrast="high"]) .hero .braille-dot{background:#3e0b35;color:#ffd9ee;border:2px solid #ce6ea6;box-shadow:inset 0 5px 12px #23051c}
+:root:not([data-contrast="high"]) .hero .braille-dot.active{background:radial-gradient(circle at 35% 25%,#fff2fb,#f19bc9 38%,#bb2779);color:#390b2e;box-shadow:0 0 20px #ff96d6,inset 0 2px 5px white}
+:root:not([data-contrast="high"]) .hero .btn.primary{background:#aa185e;color:white;border-color:#e77cb3;box-shadow:0 6px 22px #e54b9b55}
+:root:not([data-contrast="high"]) .hero .btn.secondary{background:#fff;color:#510e45}
+:root:not([data-contrast="high"]) .action-card{transition:transform .25s,box-shadow .25s,border-color .25s;background:linear-gradient(135deg,#fff,#fff0f8);box-shadow:0 12px 26px #650b3e13}
+:root:not([data-contrast="high"]) .action-card:hover{transform:translateY(-5px);box-shadow:0 16px 30px #650b3e30}
+@keyframes eloraFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){.music-notes,.hero .braille-cell{animation:none!important}.action-card{transition:none!important}}
+
+.tribute-song{line-height:1.6;margin:1rem 0}.tribute-link{display:inline-flex;align-items:center;gap:.6rem;max-width:100%;flex-wrap:wrap;padding:12px 18px;border:2px solid currentColor;border-radius:14px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:4px;transition:box-shadow .2s,transform .2s}.tribute-link:hover{transform:translateY(-2px);box-shadow:0 0 22px #e878bd55}.tribute-link:focus-visible{outline:3px solid currentColor;outline-offset:5px}@media(prefers-reduced-motion:reduce){.tribute-link{transition:none}.tribute-link:hover{transform:none}}

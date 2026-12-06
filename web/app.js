@@ -30,6 +30,7 @@ function setMessage(text, speakIt=false){
   if(speakIt) speak(text);
 }
 function speak(text, opts={}){
+  document.getElementById("eloraMusic")?.pause();
   if(!("speechSynthesis" in window) || !String(text).trim()) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(String(text));
