@@ -32,4 +32,4 @@ Créditos de contribuição não constituem declaração de titularidade patrimo
 A página inicial inclui uma melodia original sintetizada com timbre de teclado. Não é a gravação da estudante. A reprodução é opcional e pausada durante a fala da plataforma.
 
 ### Homenagem musical
-A seção “A melodia que nos inspira” faz referência a **Let It Be — The Beatles (1970)**, interpretada ao teclado por Elora, conforme identificação confirmada pela orientadora. [Apresentação original no Instagram da escola](https://www.instagram.com/reel/Dbep4yKMTYc/). O áudio de fundo é independente da apresentação. A gravação e a fotografia da estudante não são redistribuídas neste repositório.
+A seção “A melodia que nos inspira” faz referência a **Let It Be — The Beatles (1970)**, interpretada ao teclado por Elora. O áudio de fundo é independente da apresentação. A gravação e a fotografia da estudante não são redistribuídas neste repositório.
