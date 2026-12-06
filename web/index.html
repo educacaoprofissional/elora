@@ -76,7 +76,7 @@
 </div>
 <section aria-labelledby="inspiration-title" class="inspiration tribute-v5">
 <div class="tribute-art"><img alt="Arte digital da estudante tocando teclado, inspirada na fotografia original." src="./assets/elora-teclado.webp"/></div>
-<div class="tribute-copy"><p class="section-kicker">A inspiração por trás do projeto</p><h2 id="inspiration-title">A melodia que nos inspira</h2><p>Elora inspira este projeto de tecnologia assistiva. Assim como cada nota cria caminhos na música, cada ponto Braille abre novas possibilidades de autonomia, aprendizagem e inclusão.</p><p class="tribute-song"><strong>Let It Be — The Beatles</strong></p><button aria-controls="officialMusic" aria-expanded="false" class="btn tribute-play" id="loadOfficialMusic" type="button">▶ Ouvir música</button><p class="cinema-music-note">Reprodução opcional pela faixa oficial. A música para durante as orientações faladas.</p><div class="cinema-player" hidden="" id="officialMusic"></div><p class="music-credit"><a href="https://www.youtube.com/watch?v=QDYfEBY9NM4" rel="noopener noreferrer" target="_blank">Abrir faixa oficial em nova aba</a></p></div>
+<div class="tribute-copy"><p class="section-kicker">A inspiração por trás do projeto</p><h2 id="inspiration-title">A melodia que nos inspira</h2><p>Elora inspira este projeto de tecnologia assistiva. Assim como cada nota cria caminhos na música, cada ponto Braille abre novas possibilidades de autonomia, aprendizagem e inclusão.</p><p class="tribute-song"><strong>Let It Be — The Beatles</strong></p><button aria-controls="officialMusic" aria-pressed="false" class="btn tribute-play" id="loadOfficialMusic" type="button">▶ Ouvir música</button><p class="cinema-music-note">Reprodução contínua em volume suave (15%), quando ativada. Pausa durante as orientações faladas.</p><p class="music-credit"><a href="https://www.youtube.com/watch?v=QDYfEBY9NM4" rel="noopener noreferrer" target="_blank">Abrir faixa oficial em nova aba</a></p></div>
 </section><h2 class="section-title">O que você quer fazer agora?</h2>
 <div class="action-grid">
 <button class="action-card" data-go="letters" type="button">
@@ -222,11 +222,9 @@
 <button class="btn danger" id="resetProgress" type="button">Zerar progresso</button>
 </div>
 </section>
-<section aria-labelledby="credits-title" class="credits"><p class="section-kicker">Concepção • inovação • educação</p><h2 id="credits-title">Autoria e contribuições</h2><h3>Idealização, desenvolvimento tecnológico e orientação</h3><p class="credit-name">Profa. Me. Mônica de Souza Oliveira do Nascimento</p><p>Concepção da solução, arquitetura tecnológica, viabilização dos recursos materiais e orientação científica, técnica e pedagógica.</p><h3>Participação discente</h3><p>Carlos Eduardo Oliveira França da Silva</p><p>Curso Técnico em Desenvolvimento de Sistemas — E.E. Prof. Luiz Gonzaga de Camargo Fleury. Atividades educacionais e contribuições ao desenvolvimento do projeto.</p><p class="section-kicker">ODS 4 — Educação de qualidade · 2026</p></section><footer class="footer">
-<p><strong>Elora</strong> — interface com letras grandes, navegação por teclado, foco visível, áudio e alto contraste.</p>
-</footer>
+<section class="music-dock" aria-label="Player musical"><div><strong>♫ Let It Be — The Beatles</strong><p id="musicStatus" role="status">Ative a música para ouvir em volume suave.</p><button type="button" class="tool" id="musicToggle" aria-pressed="false">▶ Ativar música</button> <label for="musicVolume">Volume</label> <input id="musicVolume" type="range" min="0" max="100" value="15"/></div><div id="officialMusic" class="cinema-player"></div></section><footer class="footer elora-footer" aria-label="Créditos do projeto"><p><strong>ELORA</strong> · Tecnologia assistiva · ODS 4 · 2026</p><p>Idealização, desenvolvimento tecnológico e orientação: <strong>Profa. Me. Mônica de Souza Oliveira do Nascimento</strong></p><p>Participação discente: Carlos Eduardo Oliveira França da Silva</p><p>Curso Técnico em Desenvolvimento de Sistemas · E.E. Prof. Luiz Gonzaga de Camargo Fleury</p></footer>
 </main>
 </div>
 <script src="./app.js"></script>
-<script src="./atmosphere.js"></script><script src="./cinema.js"></script></body>
+<script src="./atmosphere.js"></script><script src="./cinema.js"></script><script src="./music.js"></script></body>
 </html>

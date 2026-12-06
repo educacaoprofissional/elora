@@ -27,3 +27,13 @@
 :root[data-contrast="high"] .cinema-scene{display:none}:root[data-contrast="high"] .cinema-wordmark{color:#000;text-shadow:none}
 @media(prefers-reduced-motion:reduce){.cinema-photo,.cinema-light{animation:none!important}#cinemaNotes{display:none}}
 @media(max-width:850px){.cinema-photo{background-size:cover,auto 100%;background-position:center,70% center}.cinema-wordmark{font-size:3.2rem}:root:not([data-contrast="high"]) .hero{background:#310824c7;min-height:0}.tribute-art img{max-height:430px}}
+
+/* V8: painel físico e rodapé discreto */
+:root:not([data-contrast="high"]) .device-card{background:linear-gradient(145deg,#350a27ed,#64133ee8);color:#fff0f8;border:1px solid #c56a9e;box-shadow:0 10px 30px #18041665}
+:root:not([data-contrast="high"]) .device-card h2,:root:not([data-contrast="high"]) .device-card .small-note,:root:not([data-contrast="high"]) #hardwareState{color:#ffe2f2}
+:root:not([data-contrast="high"]) .device-card .btn.secondary{background:#4c1237;color:#fff;border:1px solid #e49ac4}
+:root:not([data-contrast="high"]) .device-card .btn.secondary:hover{background:#8b2459}
+:root:not([data-contrast="high"]) .device-card #serialLog{background:#23091b;color:#ffe5f5;border:1px solid #9a4d78}
+.elora-footer{font-size:.83rem;line-height:1.55;text-align:center;padding:16px 12px;margin-top:30px;border-top:1px solid #b66b96}.elora-footer p{margin:4px 0}.elora-footer strong{font-weight:650}
+:root:not([data-contrast="high"]) .elora-footer{color:#f2d4e5;background:#29071ed9;border-radius:12px;backdrop-filter:blur(8px)}
+.music-dock{display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding:18px;margin-top:24px;border-radius:16px;border:1px solid #b66b96}.music-dock p{font-size:.85rem}.music-dock input{accent-color:#d64d94;max-width:110px}.music-dock iframe{width:min(100%,360px);min-height:200px;display:block;border:0}.music-dock .cinema-player:empty{display:none}:root:not([data-contrast="high"]) .music-dock{background:#29071edb;color:#ffe4f3}.music-dock .tool{background:#711947;color:white;border:1px solid #e49ac4}
