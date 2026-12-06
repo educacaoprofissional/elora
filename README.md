@@ -26,3 +26,10 @@ Créditos de contribuição não constituem declaração de titularidade patrimo
 `web/` contém o software e o laboratório virtual. `hardware/` e `documentacao/` permanecem fora do diretório publicado. Não há dependências npm ou servidor de aplicação. O ZIP original entregue continha HTML/CSS/JS, não React; o banner descreve uma etapa React. Esta versão preserva a integração HTML/CSS/JS fornecida.
 
 **Atenção:** protótipo experimental, não validado para contato tátil. Testar sem carga e sem toque. A simulação não certifica a segurança do circuito.
+
+
+### Trilha instrumental
+A página inicial inclui uma melodia original sintetizada com timbre de teclado. Não é a gravação da estudante. A reprodução é opcional e pausada durante a fala da plataforma.
+
+### Homenagem musical
+A seção “A melodia que nos inspira” faz referência a **Let It Be — The Beatles (1970)**, interpretada ao teclado por Elora, conforme identificação confirmada pela orientadora. [Apresentação original no Instagram da escola](https://www.instagram.com/reel/Dbep4yKMTYc/). O áudio de fundo é independente da apresentação. A gravação e a fotografia da estudante não são redistribuídas neste repositório.
