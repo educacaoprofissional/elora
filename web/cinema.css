@@ -1,0 +1,29 @@
+/* V7 — cenário cinematográfico em toda a janela */
+.cinema-scene{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 78% 32%,#a12c67,#420b2c 52%,#190514);isolation:isolate}
+.cinema-photo{position:absolute;inset:-5%;background-image:linear-gradient(90deg,#24071e 0%,#35091fe8 23%,#35091f4d 52%,#35091f0a 83%),url('./assets/elora-teclado.webp');background-position:center,right 4% center;background-size:cover,auto 108%;background-repeat:no-repeat;animation:cameraGlide 26s ease-in-out infinite alternate;will-change:transform}
+.cinema-light{position:absolute;inset:0;background:radial-gradient(ellipse at 12% 83%,#d6297c50,transparent 48%),linear-gradient(0deg,#1c051bb0,transparent 40%);animation:cinemaGlow 16s ease-in-out infinite alternate}
+#cinemaNotes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@keyframes cameraGlide{from{transform:scale(1.02) translate(-1%,0)}to{transform:scale(1.13) translate(1%,-1%)}}
+@keyframes cinemaGlow{from{opacity:.55}to{opacity:1}}
+:root:not([data-contrast="high"]) body{background:#27071d}
+:root:not([data-contrast="high"]) .topbar{background:#2a071de0;backdrop-filter:blur(14px);border-bottom:1px solid #ee80b5}
+:root:not([data-contrast="high"]) .layout{max-width:1600px}
+:root:not([data-contrast="high"]) .sidebar{background:#29071edb;border:1px solid #a84073;color:#fff;backdrop-filter:blur(9px)}
+:root:not([data-contrast="high"]) .sidebar .nav-btn{color:#fff5fb}
+:root:not([data-contrast="high"]) .sidebar .nav-btn:hover{background:#651341}
+:root:not([data-contrast="high"]) .main,:root:not([data-contrast="high"]) .lab-main{background:transparent;color:#fff4fa}
+:root:not([data-contrast="high"]) .hero{min-height:min(67vh,720px);background:linear-gradient(100deg,#25071edb,#4a0b3290 57%,#420b2c38);border:1px solid #e784bb;box-shadow:0 0 45px #ed49992b;backdrop-filter:blur(2px)}
+.cinema-wordmark{font:italic 900 clamp(3rem,7vw,6rem)/1.05 Georgia,serif;color:#fff0fa;text-shadow:0 0 24px #ed4c9c;margin:.18em 0}
+:root:not([data-contrast="high"]) .section-title,:root:not([data-contrast="high"]) .section-header h2,:root:not([data-contrast="high"]) .intro h2{color:#fff4fa;text-shadow:0 2px 10px #220519}
+:root:not([data-contrast="high"]) .section-header,:root:not([data-contrast="high"]) .intro{background:#28061fdd;padding:20px;border-radius:20px}
+:root:not([data-contrast="high"]) .section-header p,:root:not([data-contrast="high"]) .intro p{color:#ffe4f4}
+:root:not([data-contrast="high"]) .action-card{background:linear-gradient(135deg,#3d092bdc,#690e46d9);border:1px solid #d77caf;box-shadow:0 8px 30px #21051880;backdrop-filter:blur(8px);color:#fff}
+:root:not([data-contrast="high"]) .action-card strong,:root:not([data-contrast="high"]) .action-card small{color:#fff3fa}
+:root:not([data-contrast="high"]) .panel,:root:not([data-contrast="high"]) .letter-detail,:root:not([data-contrast="high"]) .practice-card,:root:not([data-contrast="high"]) .progress-panel,:root:not([data-contrast="high"]) .credits,:root:not([data-contrast="high"]) .device-card{color:var(--ink);background:#fff7faed;backdrop-filter:blur(10px)}
+:root:not([data-contrast="high"]) .tribute-v5{background:linear-gradient(110deg,#28071eea,#750e4ac9);backdrop-filter:blur(5px)}
+.tribute-art img{width:100%;height:100%;object-fit:cover;max-height:520px;display:block;border-radius:22px}.tribute-art{border:1px solid #e987bb;box-shadow:0 0 35px #e77aaf33}
+.cinema-music-note{font-size:.85rem}.cinema-player iframe{max-width:460px}
+:root[data-effects="off"] .cinema-photo,:root[data-effects="off"] .cinema-light{animation:none!important}:root[data-effects="off"] #cinemaNotes{display:none}
+:root[data-contrast="high"] .cinema-scene{display:none}:root[data-contrast="high"] .cinema-wordmark{color:#000;text-shadow:none}
+@media(prefers-reduced-motion:reduce){.cinema-photo,.cinema-light{animation:none!important}#cinemaNotes{display:none}}
+@media(max-width:850px){.cinema-photo{background-size:cover,auto 100%;background-position:center,70% center}.cinema-wordmark{font-size:3.2rem}:root:not([data-contrast="high"]) .hero{background:#310824c7;min-height:0}.tribute-art img{max-height:430px}}
