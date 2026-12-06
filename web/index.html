@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#800c3c" />
+  <meta name="description" content="Elora — plataforma educacional acessível para aprendizagem de Braille com áudio, teclado e célula física." />
+  <title>Elora — Tecnologia e educação para uma sociedade mais inclusiva.</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-braille" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div>
+        <p class="eyebrow">Tecnologia assistiva para aprendizagem</p>
+        <h1>ELORA</h1>
+        <p class="tagline">Tecnologia e educação para uma sociedade mais inclusiva.</p>
+      </div>
+    </div>
+
+    <div class="access-tools" aria-label="Ferramentas de acessibilidade">
+      <button id="fontDown" class="tool" type="button" aria-label="Diminuir tamanho das letras">A−</button>
+      <button id="fontUp" class="tool" type="button" aria-label="Aumentar tamanho das letras">A+</button>
+      <button id="contrast" class="tool" type="button" aria-pressed="false">Alto contraste</button>
+      <button id="readMessage" class="tool" type="button">Ouvir mensagem</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" aria-label="Menu principal">
+      <button class="nav-btn current" data-view="home" aria-current="page"><span>⌂</span> Início</button>
+      <button class="nav-btn" data-view="letters"><span>A</span> Aprender letras</button>
+      <button class="nav-btn" data-view="words"><span>ABC</span> Palavras</button>
+      <button class="nav-btn" data-view="phrases"><span>≡</span> Frases</button>
+      <button class="nav-btn" data-view="free"><span>⌨</span> Digitação livre</button>
+      <a class="nav-link" href="./laboratorio/">✦ Laboratório virtual</a>
+      <button class="nav-btn" data-view="progress"><span>★</span> Progresso</button>
+
+      <section class="device-card" aria-labelledby="device-title">
+        <h2 id="device-title">Célula física experimental</h2><p class="small-note">Uso de bancada supervisionado, sem toque. A conexão não comprova movimento real. Corte físico de energia obrigatório.</p>
+        <p id="serialStatus" class="device-status"><span class="status-dot"></span>Desconectada</p>
+        <button id="connectSerial" class="btn secondary full" type="button">Conectar Arduino</button>
+        <p id="serialHelp" class="small-note">Use Chrome ou Edge no computador, com site HTTPS e Arduino conectado por USB.</p>
+        <p id="hardwareState" class="small-note" role="status" aria-live="polite">Hardware: aguardando conexão.</p>
+        <button id="stopHardware" class="btn danger full" type="button" disabled>PARAR / ABAIXAR PONTOS</button>
+        <button id="testHardware" class="btn secondary full" type="button" disabled>Testar 6 canais (sem carga)</button>
+        <details class="serial-details"><summary>Mensagens do Arduino</summary><pre id="serialLog" aria-label="Registros da comunicação serial"></pre></details>
+      </section>
+    </nav>
+
+    <main id="conteudo" class="main" tabindex="-1">
+      <section id="liveMessage" class="live-message" aria-live="polite" aria-atomic="true">
+        <div class="live-icon" aria-hidden="true">♪</div>
+        <div>
+          <span class="live-label">Mensagem do Elora</span>
+          <p id="messageText">Bem-vindo ao Elora Escolha uma atividade para começar.</p>
+        </div>
+      </section>
+
+      <section id="view-home" class="view active" aria-labelledby="home-title">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="section-kicker">ELORA · TECNOLOGIA ASSISTIVA · ODS 4</p>
+            <h2 id="home-title">Aprender Braille ficou mais interativo.</h2>
+            <p>Explore o alfabeto, pratique com áudio e conheça uma célula tátil experimental de seis pontos. Aprenda no seu ritmo.</p>
+            <div class="actions">
+              <button class="btn primary large" data-go="letters" type="button">Começar pelas letras</button>
+              <a class="btn lab-link" href="./laboratorio/">Experimentar laboratório virtual</a>
+              <button id="orientation" class="btn secondary large" type="button">Ouvir orientação</button>
+            </div>
+          </div>
+          <div class="hero-cell">
+            <div id="heroBraille" class="braille-cell" role="img" aria-label="Exemplo da letra B em Braille"></div>
+            <p><strong>Exemplo:</strong> letra B, pontos 1 e 2.</p>
+          </div>
+        </div>
+
+        <h2 class="section-title">O que você quer fazer agora?</h2>
+        <div class="action-grid">
+          <button class="action-card" data-go="letters" type="button">
+            <span class="action-number">1</span>
+            <strong>Aprender letras</strong>
+            <small>Ouça a letra, conheça seus pontos e envie para a célula física.</small>
+          </button>
+          <button class="action-card" data-go="words" type="button">
+            <span class="action-number">2</span>
+            <strong>Praticar palavras</strong>
+            <small>Ouça uma palavra curta e digite usando o teclado adaptado.</small>
+          </button>
+          <button class="action-card" data-go="phrases" type="button">
+            <span class="action-number">3</span>
+            <strong>Praticar frases</strong>
+            <small>Treine frases simples e receba feedback por áudio.</small>
+          </button>
+          <button class="action-card" data-go="free" type="button">
+            <span class="action-number">4</span>
+            <strong>Digitação livre</strong>
+            <small>Explore o teclado, escreva e ouça as teclas pressionadas.</small>
+          </button>
+        </div>
+      </section>
+
+      <section id="view-letters" class="view" aria-labelledby="letters-title">
+        <header class="section-header">
+          <p class="section-kicker">Etapa 1</p>
+          <h2 id="letters-title">Aprender letras</h2>
+          <p>Escolha uma letra. O Elora informa os pontos, fala em voz alta e permite enviar um comando explícito à célula física, quando conectada.</p>
+        </header>
+
+        <div class="letter-layout">
+          <section class="panel">
+            <h3>Escolha uma letra</h3>
+            <div id="alphabet" class="letter-grid" role="group" aria-label="Alfabeto"></div>
+          </section>
+
+          <section class="letter-detail">
+            <div class="letter-detail-top">
+              <div>
+                <span class="detail-label">Letra selecionada</span>
+                <div id="selectedLetter" class="selected-letter" aria-hidden="true">A</div>
+              </div>
+              <div id="letterBraille" class="braille-cell" role="img"></div>
+            </div>
+            <div class="points-box">
+              <span>Pontos ativos</span>
+              <strong id="activePoints">1</strong>
+            </div>
+            <div class="actions stack">
+              <button id="repeatLetter" class="btn primary" type="button">Ouvir e mostrar novamente</button>
+              <button id="sendLetter" class="btn secondary" type="button" disabled>Enviar letra ao Arduino</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="view-words" class="view practice-view" aria-labelledby="words-title">
+        <header class="section-header">
+          <p class="section-kicker">Etapa 2</p>
+          <h2 id="words-title">Praticar palavras</h2>
+          <p>Ouça com atenção e digite a palavra.</p>
+        </header>
+        <div class="practice-card">
+          <div class="challenge-box">
+            <span class="challenge-label">Desafio atual</span>
+            <p>Pressione <strong>Ouvir desafio</strong> sempre que precisar repetir.</p>
+            <button class="btn audio large hearChallenge" type="button">Ouvir desafio</button>
+          </div>
+          <form class="practiceForm" data-type="words">
+            <label for="wordAnswer">Digite sua resposta</label>
+            <p class="field-help">Use o teclado com os adesivos em Braille. Pressione Enter ou use o botão para verificar.</p>
+            <input id="wordAnswer" class="answerInput" autocomplete="off" spellcheck="false" />
+            <div class="actions">
+              <button class="btn primary large" type="submit">Verificar resposta</button>
+              <button class="btn secondary large nextChallenge" type="button">Novo desafio</button>
+            </div>
+          </form>
+          <label class="switch-row">
+            <input class="speakKeys" type="checkbox" checked />
+            <span><strong>Falar as teclas digitadas</strong><small>Ajuda a confirmar cada letra encontrada no teclado.</small></span>
+          </label>
+        </div>
+      </section>
+
+      <section id="view-phrases" class="view practice-view" aria-labelledby="phrases-title">
+        <header class="section-header">
+          <p class="section-kicker">Etapa 3</p>
+          <h2 id="phrases-title">Praticar frases curtas</h2>
+          <p>Ouça com atenção e digite a frase.</p>
+        </header>
+        <div class="practice-card">
+          <div class="challenge-box">
+            <span class="challenge-label">Desafio atual</span>
+            <p>Pressione <strong>Ouvir desafio</strong> sempre que precisar repetir.</p>
+            <button class="btn audio large hearChallenge" type="button">Ouvir desafio</button>
+          </div>
+          <form class="practiceForm" data-type="phrases">
+            <label for="phraseAnswer">Digite sua resposta</label>
+            <p class="field-help">Comece com frases curtas e simples.</p>
+            <input id="phraseAnswer" class="answerInput" autocomplete="off" spellcheck="false" />
+            <div class="actions">
+              <button class="btn primary large" type="submit">Verificar resposta</button>
+              <button class="btn secondary large nextChallenge" type="button">Novo desafio</button>
+            </div>
+          </form>
+          <label class="switch-row">
+            <input class="speakKeys" type="checkbox" checked />
+            <span><strong>Falar as teclas digitadas</strong><small>Você pode desligar esta opção a qualquer momento.</small></span>
+          </label>
+        </div>
+      </section>
+
+      <section id="view-free" class="view" aria-labelledby="free-title">
+        <header class="section-header">
+          <p class="section-kicker">Exploração</p>
+          <h2 id="free-title">Digitação livre</h2>
+          <p>Escreva no seu ritmo. O Elora pode falar cada tecla para auxiliar a localização.</p>
+        </header>
+        <div class="practice-card">
+          <label for="freeText" class="main-label">Área de escrita</label>
+          <textarea id="freeText" rows="8" placeholder="Comece a digitar aqui..."></textarea>
+          <div class="actions">
+            <button id="readFreeText" class="btn audio" type="button">Ouvir o texto</button>
+            <button id="clearFreeText" class="btn secondary" type="button">Limpar</button>
+          </div>
+          <label class="switch-row">
+            <input id="freeSpeakKeys" type="checkbox" checked />
+            <span><strong>Falar as teclas digitadas</strong><small>Ajuda na localização das teclas.</small></span>
+          </label>
+        </div>
+      </section>
+
+      <section id="view-progress" class="view" aria-labelledby="progress-title">
+        <header class="section-header">
+          <p class="section-kicker">Acompanhamento</p>
+          <h2 id="progress-title">Meu progresso</h2>
+          <p>Os dados ficam salvos somente neste navegador.</p>
+        </header>
+
+        <div class="stats-grid">
+          <div class="stat-card"><strong id="attempts">0</strong><span>Tentativas</span></div>
+          <div class="stat-card"><strong id="correct">0</strong><span>Acertos</span></div>
+          <div class="stat-card"><strong id="accuracy">0%</strong><span>Aproveitamento</span></div>
+        </div>
+        <div class="progress-panel">
+          <h3>Resumo</h3>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progressFill"></span></div>
+          <p id="progressText">Faça uma atividade para começar a registrar seu progresso.</p>
+          <button id="resetProgress" class="btn danger" type="button">Zerar progresso</button>
+        </div>
+      </section>
+
+      <section class="credits" aria-labelledby="credits-title"><p class="section-kicker">Concepção • inovação • educação</p><h2 id="credits-title">Autoria e contribuições</h2><h3>Idealização, desenvolvimento tecnológico e orientação</h3><p class="credit-name">Profa. Me. Mônica de Souza Oliveira do Nascimento</p><p>Concepção da solução, arquitetura tecnológica, viabilização dos recursos materiais e orientação científica, técnica e pedagógica.</p><h3>Participação discente</h3><p>Carlos Eduardo Oliveira França da Silva</p><p>Curso Técnico em Desenvolvimento de Sistemas — E.E. Prof. Luiz Gonzaga de Camargo Fleury. Atividades educacionais e contribuições ao desenvolvimento do projeto.</p><p class="section-kicker">ODS 4 — Educação de qualidade · 2026</p></section><footer class="footer">
+        <p><strong>Elora</strong> — interface com letras grandes, navegação por teclado, foco visível, áudio e alto contraste.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
