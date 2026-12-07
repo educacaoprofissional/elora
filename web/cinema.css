@@ -173,3 +173,23 @@ body > .topbar:has(.v16-compact){gap:16px;padding-bottom:20px}
 :root[data-contrast="high"] .topbar .logo-braille i{background:#fff;width:15px;height:15px}
 @media(max-width:900px){.v13-brandbar,body > .topbar:not(:has(.v13-brandbar)){flex-wrap:wrap;gap:12px;padding:14px 20px}.topbar .access-tools{flex:1 1 100%;justify-content:flex-start}.topbar .elora-signature{font-size:3.4rem}}
 @media(max-width:480px){.topbar .elora-signature{font-size:2.8rem}.topbar .access-tools .tool{white-space:normal;max-width:100%;padding:8px 10px}.topbar .logo-braille{width:40px}.topbar .eyebrow{font-size:.62rem}}
+
+/* V19 — ajustes finos solicitados: cabeçalho e créditos maiores */
+.topbar .elora-signature{font-size:clamp(3.7rem,5.3vw,6.4rem);line-height:1.01}
+.topbar .eyebrow{font-size:.82rem;line-height:1.35;letter-spacing:.085em}
+.topbar .tagline{font-size:1.02rem;line-height:1.4;max-width:40ch}
+.topbar .access-tools .tool{font-size:.94rem}
+.elora-footer{font-size:1rem;line-height:1.72;padding:20px 16px;margin-top:34px}
+.elora-footer p{margin:6px 0}
+.elora-footer strong{font-weight:750}
+@media(max-width:900px){
+  .topbar .elora-signature{font-size:4rem}
+  .topbar .eyebrow{font-size:.78rem}
+  .topbar .tagline{font-size:.98rem}
+}
+@media(max-width:480px){
+  .topbar .elora-signature{font-size:3.2rem}
+  .topbar .eyebrow{font-size:.72rem}
+  .topbar .tagline{font-size:.94rem}
+  .elora-footer{font-size:.95rem;line-height:1.65}
+}
