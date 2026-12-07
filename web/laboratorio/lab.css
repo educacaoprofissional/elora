@@ -26,5 +26,5 @@
 @media(max-width:650px){.v11-control-panel .v9-readout{grid-template-columns:1fr}.v11-control-panel .lab-alphabet{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
 
-/* V22 — rodapé e pequenos ajustes visuais do laboratório */
-.lab-main .footer.elora-footer{margin-top:34px}
+/* V23 — rodapé alinhado à identidade visual */
+.footer.elora-footer{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:18px}.footer-ods{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:18px;background:linear-gradient(145deg,rgba(255,239,247,.9),rgba(255,214,233,.82));border:1px solid rgba(205,43,108,.22);color:#8b2055;box-shadow:0 14px 28px rgba(104,11,57,.12)}.footer-ods img{width:62px;height:auto}.footer-ods div{display:grid;line-height:1.12;font-weight:900}.footer-ods span{font-size:.9rem;color:#a63f6f}@media (max-width:860px){.footer.elora-footer{grid-template-columns:1fr}}

@@ -31,12 +31,32 @@
 <button aria-pressed="false" class="tool" id="cinemaMusic" type="button">♫ Música</button></div>
 </div>
 <section aria-labelledby="inspiration-title" class="inspiration tribute-v5 v10-header-inspiration v15-reflection v16-compact">
-<div aria-hidden="true" class="floating-notes-set"><span class="float-note n1">♪</span><span class="float-note n2">♫</span><span class="float-note n3">♩</span><span class="float-note n4">⠿</span><span class="float-note n5">⠓</span><span class="float-note n6">♪</span></div>
+
 <div class="tribute-copy"><div class="v16-editorial"><p class="section-kicker">A inspiração por trás do projeto</p><h2 id="inspiration-title">A melodia que nos inspira</h2><p class="tribute-dedication">Elora inspira este projeto de tecnologia assistiva.</p><blockquote class="elora-reflection"><p>Assim como cada nota cria caminhos na música, cada ponto Braille abre novas possibilidades de autonomia, aprendizagem e inclusão.</p></blockquote></div><div class="v16-musical"><p class="tribute-song"><strong>Let It Be — The Beatles</strong></p><button aria-controls="officialMusic" aria-pressed="false" class="btn tribute-play" id="loadOfficialMusic" type="button">▶ Ouvir música</button><p class="cinema-music-note">Reprodução contínua em volume suave (15%), quando ativada. Pausa durante as orientações faladas.</p><p class="music-credit"><a href="https://www.youtube.com/watch?v=QDYfEBY9NM4" rel="noopener noreferrer" target="_blank">Abrir faixa oficial em nova aba</a></p></div></div>
 </section>
 </header>
 <div class="layout">
-<nav aria-label="Menu principal" class="sidebar"><section aria-labelledby="device-title" class="device-card">
+<nav aria-label="Menu principal" class="sidebar">
+<section aria-labelledby="sidebar-nav-title" class="sidebar-panel sidebar-nav-panel">
+<p class="sidebar-eyebrow">Elora · navegação</p>
+<h2 class="sidebar-title-main" id="sidebar-nav-title">Início e atividades</h2>
+<button aria-current="page" class="nav-btn current" data-view="home"><span>⌂</span> Início</button>
+<button class="nav-btn" data-view="letters"><span>A</span> Aprender letras</button>
+<button class="nav-btn" data-view="words"><span>ABC</span> Palavras</button>
+<button class="nav-btn" data-view="phrases"><span>≡</span> Frases</button>
+<button class="nav-btn" data-view="free"><span>⌨</span> Digitação livre</button>
+<button class="nav-btn" data-view="progress"><span>★</span> Progresso</button>
+<a class="nav-link cinematic" href="./laboratorio/">✦ Laboratório virtual</a>
+<p class="small-note sidebar-tip">Navegue pela plataforma e use os botões abaixo para avançar ou voltar entre as páginas.</p>
+<div class="pager-panel">
+<p class="pager-indicator" id="pageIndicator">Página 1 de 6 · Início</p>
+<div class="pager-actions">
+<button class="pager-btn" id="prevView" type="button">← Anterior</button>
+<button class="pager-btn primary" id="nextView" type="button">Próxima →</button>
+</div>
+</div>
+</section>
+<section aria-labelledby="device-title" class="device-card sidebar-panel hardware-wow">
 <p class="v21-hardware-kicker">ELORA · HARDWARE</p><h2 id="device-title">Célula física experimental</h2><div class="v21-device-art" aria-hidden="true"><svg viewBox="0 0 280 175" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="v21case" x2="1" y2="1"><stop stop-color="#a84f83"/><stop offset="1" stop-color="#341027"/></linearGradient><linearGradient id="v21pin"><stop stop-color="#753652"/><stop offset=".48" stop-color="#ffe0cf"/><stop offset="1" stop-color="#a95470"/></linearGradient><radialGradient id="v21cap"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffb8df"/></radialGradient></defs><ellipse cx="140" cy="150" rx="106" ry="16" fill="#10030e"/><ellipse cx="140" cy="150" rx="112" ry="18" fill="none" stroke="#ec6aa9" opacity=".6"/><path d="M42 64 L92 119 H238 V145 H92 L42 90Z" fill="#461431" stroke="#e17db1"/><path d="M42 64 H188 L238 119 H92Z" fill="url(#v21case)" stroke="#ffc4e3"/><g><ellipse cx="88" cy="72" rx="13" ry="6" fill="#26091e"/><path d="M78 55 V72 Q88 79 98 72 V55Z" fill="url(#v21pin)"/><ellipse cx="88" cy="55" rx="10" ry="5" fill="url(#v21cap)"/></g><g><ellipse cx="150" cy="72" rx="13" ry="6" fill="#26091e"/><path d="M140 55 V72 Q150 79 160 72 V55Z" fill="url(#v21pin)"/><ellipse cx="150" cy="55" rx="10" ry="5" fill="url(#v21cap)"/></g><g><ellipse cx="104" cy="90" rx="13" ry="6" fill="#26091e"/><path d="M94 73 V90 Q104 97 114 90 V73Z" fill="url(#v21pin)"/><ellipse cx="104" cy="73" rx="10" ry="5" fill="url(#v21cap)"/></g><g><ellipse cx="166" cy="90" rx="13" ry="6" fill="#26091e"/><path d="M156 73 V90 Q166 97 176 90 V73Z" fill="url(#v21pin)"/><ellipse cx="166" cy="73" rx="10" ry="5" fill="url(#v21cap)"/></g><g><ellipse cx="120" cy="108" rx="13" ry="6" fill="#26091e"/><path d="M110 91 V108 Q120 115 130 108 V91Z" fill="url(#v21pin)"/><ellipse cx="120" cy="91" rx="10" ry="5" fill="url(#v21cap)"/></g><g><ellipse cx="182" cy="108" rx="13" ry="6" fill="#26091e"/><path d="M172 91 V108 Q182 115 192 108 V91Z" fill="url(#v21pin)"/><ellipse cx="182" cy="91" rx="10" ry="5" fill="url(#v21cap)"/></g><text x="108" y="137" fill="#fff0fa" font-size="12" letter-spacing="3">ELORA</text></svg></div><p class="v21-art-note">Ilustração do conceito · não indica movimento real</p><p class="small-note">Uso de bancada supervisionado, sem toque. A conexão não comprova movimento real. Corte físico de energia obrigatório.</p>
 <p class="device-status" id="serialStatus"><span class="status-dot"></span>Desconectada</p>
 <button class="btn secondary full" id="connectSerial" type="button">Conectar Arduino</button>
@@ -46,16 +66,6 @@
 <button class="btn secondary full" disabled="" id="testHardware" type="button">Testar 6 canais (sem carga)</button>
 <details class="serial-details"><summary>Mensagens do Arduino</summary><pre aria-label="Registros da comunicação serial" id="serialLog"></pre></details>
 </section>
-<section class="sidebar-group" aria-labelledby="sidebar-nav-title"><p class="sidebar-title" id="sidebar-nav-title">Navegação da plataforma</p>
-<button aria-current="page" class="nav-btn current" data-view="home"><span>⌂</span> Início</button>
-<button class="nav-btn" data-view="letters"><span>A</span> Aprender letras</button>
-<button class="nav-btn" data-view="words"><span>ABC</span> Palavras</button>
-<button class="nav-btn" data-view="phrases"><span>≡</span> Frases</button>
-<button class="nav-btn" data-view="free"><span>⌨</span> Digitação livre</button>
-<button class="nav-btn" data-view="progress"><span>★</span> Progresso</button>
-<a class="nav-link" href="./laboratorio/">✦ Laboratório virtual</a>
-</section>
-<section class="sidebar-group sidebar-pager" aria-labelledby="pager-title"><p class="sidebar-title" id="pager-title">Avançar ou voltar</p><p class="pager-indicator" id="pageIndicator">Página 1 de 6 · Início</p><div class="pager-actions"><button class="pager-btn" id="prevView" type="button">← Página anterior</button><button class="pager-btn primary" id="nextView" type="button">Próxima página →</button></div></section>
 </nav>
 <main class="main" id="conteudo" tabindex="-1">
 <section aria-atomic="true" aria-live="polite" class="live-message" id="liveMessage">
@@ -227,7 +237,7 @@
 <button class="btn danger" id="resetProgress" type="button">Zerar progresso</button>
 </div>
 </section>
-<section aria-label="Player musical" class="music-dock"><div><strong>♫ Let It Be — The Beatles</strong><p id="musicStatus" role="status">Ative a música para ouvir em volume suave.</p><button aria-pressed="false" class="tool" id="musicToggle" type="button">▶ Ativar música</button> <label for="musicVolume">Volume</label> <input id="musicVolume" max="100" min="0" type="range" value="15"/></div><div class="cinema-player" id="officialMusic"></div></section><footer aria-label="Créditos do projeto" class="footer elora-footer"><div class="footer-brand"><img src="./assets/ods4.webp" alt="ODS 4 — Educação de Qualidade" width="84" height="104"/><p class="footer-ods-text"><strong>ODS 4</strong><span>Educação de Qualidade</span></p></div><div class="footer-copy"><p><strong>ELORA</strong> · Tecnologia assistiva · ODS 4 · 2026</p><p>Idealização, desenvolvimento tecnológico e orientação: <strong>Profa. Me. Mônica de Souza Oliveira do Nascimento</strong></p><p>Participação discente: Carlos Eduardo Oliveira França da Silva</p><p>Curso Técnico em Desenvolvimento de Sistemas · E.E. Prof. Luiz Gonzaga de Camargo Fleury</p></div></footer>
+<section aria-label="Player musical" class="music-dock"><div><strong>♫ Let It Be — The Beatles</strong><p id="musicStatus" role="status">Ative a música para ouvir em volume suave.</p><button aria-pressed="false" class="tool" id="musicToggle" type="button">▶ Ativar música</button> <label for="musicVolume">Volume</label> <input id="musicVolume" max="100" min="0" type="range" value="15"/></div><div class="cinema-player" id="officialMusic"></div></section><footer aria-label="Créditos do projeto" class="footer elora-footer"><div class="footer-ods"><img src="./assets/ods4.webp" alt="ODS 4 — Educação de Qualidade" width="72" height="90"/><div><strong>ODS 4</strong><span>Educação de Qualidade</span></div></div><div class="footer-copy"><p><strong>ELORA</strong> · Tecnologia assistiva · ODS 4 · 2026</p><p>Idealização, desenvolvimento tecnológico e orientação: <strong>Profa. Me. Mônica de Souza Oliveira do Nascimento</strong></p><p>Participação discente: Carlos Eduardo Oliveira França da Silva</p><p>Curso Técnico em Desenvolvimento de Sistemas · E.E. Prof. Luiz Gonzaga de Camargo Fleury</p></div></footer>
 </main>
 </div>
 <script src="./app.js"></script>

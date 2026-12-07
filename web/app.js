@@ -71,7 +71,7 @@ function updatePager(){
   const nextBtn = document.getElementById("nextView");
   const idx = viewOrder.indexOf(currentView);
   const labels = {home:"Início",letters:"Aprender letras",words:"Palavras",phrases:"Frases",free:"Digitação livre",progress:"Progresso"};
-  if(indicator) indicator.textContent = `Página ${idx+1} de ${viewOrder.length} · ${labels[currentView] || currentView}`;
+  if(indicator) indicator.textContent = `Página ${idx + 1} de ${viewOrder.length} · ${labels[currentView] || currentView}`;
   if(prevBtn) prevBtn.disabled = idx <= 0;
   if(nextBtn) nextBtn.disabled = idx >= viewOrder.length - 1;
 }
