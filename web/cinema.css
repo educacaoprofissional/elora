@@ -48,3 +48,29 @@
 :root:not([data-contrast="high"]) #view-home > .hero{min-height:0;padding-block:30px}
 :root[data-contrast="high"] .v10-header-inspiration{color:#000;background:#fff}
 @media(max-width:850px){:root:not([data-contrast="high"]) .topbar > .v10-header-inspiration{grid-template-columns:1fr}.v10-header-inspiration .tribute-art{grid-column:1;grid-row:2;max-height:240px}.v10-header-inspiration .tribute-art img{max-height:240px}}
+
+
+/* V11 — cabeçalho cinematográfico com homenagem sobreposta */
+.topbar{position:relative;background:linear-gradient(180deg,rgba(23,4,19,.45),rgba(23,4,19,.25));backdrop-filter:blur(6px);border-bottom-color:rgba(255,180,220,.35)}
+.topbar::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,4,15,.22),rgba(18,4,15,0));pointer-events:none}
+.topbar > *{position:relative;z-index:1}
+:root:not([data-contrast='high']) .topbar > .v10-header-inspiration{background:linear-gradient(115deg,rgba(31,5,22,.34),rgba(98,17,63,.24));border:1px solid rgba(250,186,223,.42);box-shadow:0 18px 60px rgba(31,5,22,.32), inset 0 1px 0 rgba(255,255,255,.14);backdrop-filter:blur(8px);overflow:hidden}
+.topbar > .v10-header-inspiration::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,5,20,.70),rgba(65,10,43,.36) 44%,rgba(91,13,59,.18) 100%);pointer-events:none}
+.topbar > .v10-header-inspiration > *{position:relative;z-index:1}
+.v10-header-inspiration .tribute-copy{padding:clamp(10px,2vw,18px)}
+.v10-header-inspiration .tribute-copy h2{text-shadow:0 4px 24px rgba(255,72,158,.35)}
+.v10-header-inspiration .tribute-copy p,.v10-header-inspiration .music-credit a,.v10-header-inspiration .cinema-music-note{color:#fff0f8}
+.v10-header-inspiration .tribute-play{box-shadow:0 10px 28px rgba(232,74,152,.26)}
+.v10-header-inspiration .tribute-art,.v10-header-inspiration .tribute-art img{min-height:100%;height:100%}
+.v10-header-inspiration .tribute-art img{max-height:360px;object-position:72% center;filter:saturate(1.05) contrast(1.05)}
+@media (max-width:850px){.topbar > .v10-header-inspiration::before{background:linear-gradient(180deg,rgba(27,5,20,.58),rgba(97,14,59,.20))}.v10-header-inspiration .tribute-art img{max-height:260px}}
+
+/* V11 — card lateral mais destacado */
+:root:not([data-contrast='high']) .device-card{position:relative;background:linear-gradient(160deg,rgba(67,10,45,.98),rgba(112,21,73,.94) 58%,rgba(48,8,31,.98));border:1px solid rgba(243,170,209,.58);box-shadow:0 18px 44px rgba(22,4,16,.42), 0 0 0 1px rgba(255,255,255,.06) inset, 0 0 36px rgba(255,91,170,.12)}
+:root:not([data-contrast='high']) .device-card::before{content:'';position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 18% 10%,rgba(255,198,228,.18),transparent 30%),radial-gradient(circle at 85% 0%,rgba(255,100,190,.14),transparent 25%);pointer-events:none}
+.device-card > *{position:relative;z-index:1}
+.device-card h2{font-size:1.15rem;letter-spacing:.02em}
+.device-card .device-status{padding:12px 14px;border-radius:14px;background:rgba(23,4,18,.38);border:1px solid rgba(246,196,226,.18);font-weight:700}
+.device-card .btn.full{box-shadow:0 12px 24px rgba(17,3,13,.26)}
+.device-card summary{cursor:pointer;color:#fff}
+
