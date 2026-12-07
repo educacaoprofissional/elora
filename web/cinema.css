@@ -85,3 +85,11 @@
 :root[data-contrast="high"] .topbar > .v10-header-inspiration::before,:root[data-contrast="high"] .topbar::after{display:none}
 :root[data-contrast="high"] .v10-header-inspiration .tribute-copy p,:root[data-contrast="high"] .v10-header-inspiration .music-credit a{color:#000;text-shadow:none}
 :root[data-contrast="high"] .v10-header-inspiration .tribute-copy h2{text-shadow:none}
+
+/* V13 — somente a faixa do logotipo e controles fica sem cenário animado. */
+body > .topbar:has(.v13-brandbar){padding:0 0 24px;gap:24px}
+.v13-brandbar{flex:0 0 100%;width:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;padding:24px clamp(20px,4vw,60px)}
+:root:not([data-contrast="high"]) .v13-brandbar{background:linear-gradient(110deg,#24091e,#680b3d 55%,#a81765);box-shadow:0 8px 24px #25051c55;border-bottom:1px solid #e68cb7}
+:root[data-contrast="high"] .v13-brandbar{background:#000;color:#fff}
+.topbar:has(.v13-brandbar) > .v10-header-inspiration{width:calc(100% - 2 * clamp(20px,4vw,60px));flex-basis:calc(100% - 2 * clamp(20px,4vw,60px))}
+@media(max-width:850px){.v13-brandbar{padding:20px;gap:16px}.topbar:has(.v13-brandbar) > .v10-header-inspiration{width:calc(100% - 40px);flex-basis:calc(100% - 40px)}}
