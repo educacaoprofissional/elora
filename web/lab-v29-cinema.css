@@ -290,3 +290,16 @@ body>.topbar:has(.v13-brandbar)>.v13-brandbar{z-index:4}
 .v29-rights{margin-top:15px;text-align:left;font-size:.85rem;line-height:1.6;border-top:1px solid #b66b96;padding-top:12px;overflow-wrap:anywhere}
 .v29-rights summary{cursor:pointer;font-weight:800;text-align:center}.v29-rights a{color:inherit;text-decoration:underline}.v29-rights p{margin:10px 0}
 :root[data-contrast="high"] .v29-home{color:#000;background:#fff;border:2px solid #000}
+
+/* V36 — transparência apenas na faixa institucional, para revelar o cenário e as notas V26 atrás dos controles. */
+:root:not([data-contrast="high"]):not([data-effects="off"]) .v13-brandbar,
+:root:not([data-contrast="high"]):not([data-effects="off"]) body > .topbar:not(:has(.v13-brandbar)) {
+  background:linear-gradient(110deg,rgba(35,8,24,.68),rgba(48,11,32,.62) 60%,rgba(57,14,41,.66));
+  backdrop-filter:none;
+}
+@media(prefers-reduced-motion:reduce){
+  :root:not([data-contrast="high"]) .v13-brandbar,
+  :root:not([data-contrast="high"]) body > .topbar:not(:has(.v13-brandbar)) {
+    background:linear-gradient(110deg,#230818,#300b20 60%,#390e29);
+  }
+}

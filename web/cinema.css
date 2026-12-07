@@ -344,3 +344,16 @@ html[data-embedded-lab="true"] .lab-main{max-width:1250px;margin:0 auto;padding:
 #labFrame{display:block;position:static;width:100%;height:700px;border:0;background:transparent}
 @media(max-width:950px){.v13-brandbar:has(.v34-player:not([hidden])){grid-template-columns:minmax(0,1fr) auto;position:relative!important}.v13-brandbar:has(.v34-player:not([hidden])) .access-tools{grid-column:1;grid-row:2}.v34-player{grid-column:2;grid-row:1/3}}
 @media(max-width:650px){.v13-brandbar:has(.v34-player:not([hidden])){grid-template-columns:1fr}.v34-player{grid-column:1;grid-row:auto;justify-self:end}.v13-brandbar:has(.v34-player:not([hidden])) .access-tools{grid-row:auto}}
+
+/* V36 — transparência apenas na faixa institucional, para revelar o cenário e as notas V26 atrás dos controles. */
+:root:not([data-contrast="high"]):not([data-effects="off"]) .v13-brandbar,
+:root:not([data-contrast="high"]):not([data-effects="off"]) body > .topbar:not(:has(.v13-brandbar)) {
+  background:linear-gradient(110deg,rgba(35,8,24,.68),rgba(48,11,32,.62) 60%,rgba(57,14,41,.66));
+  backdrop-filter:none;
+}
+@media(prefers-reduced-motion:reduce){
+  :root:not([data-contrast="high"]) .v13-brandbar,
+  :root:not([data-contrast="high"]) body > .topbar:not(:has(.v13-brandbar)) {
+    background:linear-gradient(110deg,#230818,#300b20 60%,#390e29);
+  }
+}
