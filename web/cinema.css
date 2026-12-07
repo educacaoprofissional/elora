@@ -193,3 +193,11 @@ body > .topbar:has(.v16-compact){gap:16px;padding-bottom:20px}
   .topbar .tagline{font-size:.94rem}
   .elora-footer{font-size:.95rem;line-height:1.65}
 }
+
+/* V21 — ODS 4 e destaque do hardware experimental */
+.v21-ods{margin:0 auto 10px;display:grid;justify-items:center;gap:6px;text-align:center}.v21-ods img{width:clamp(105px,12vw,158px);height:auto;object-fit:contain;filter:drop-shadow(0 0 12px #ec489988) drop-shadow(0 8px 15px #20051188)}.v21-ods figcaption{font-size:.85rem;font-weight:700;max-width:22ch;color:inherit}
+.sidebar .device-card{margin-top:0;margin-bottom:12px;min-width:0;padding:16px 14px}.v21-hardware-kicker{font-size:.72rem;letter-spacing:.12em;font-weight:800;margin:0 0 7px}.sidebar .device-card h2{font-family:Georgia,serif;font-size:1.45rem;line-height:1.15;margin:0 0 12px}.v21-device-art{border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#a32b6d66,transparent 70%);margin:4px 0}.v21-device-art svg{display:block;width:100%;height:auto;filter:drop-shadow(0 0 8px #ff83ba44)}.v21-art-note{font-size:.72rem;line-height:1.4;margin:0 0 12px}.sidebar .device-card .btn{overflow-wrap:anywhere;padding-inline:8px}.sidebar .device-card #serialLog{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+:root:not([data-contrast="high"]) .sidebar .device-card{background:radial-gradient(ellipse at 88% 0%,#a8276a88,transparent 50%),linear-gradient(150deg,#290619,#561134 55%,#25071d);border:2px solid #ef9acb;box-shadow:0 0 24px #ed489b66,inset 0 0 18px #ed489b24,0 12px 35px #10030e88;color:#fff1fa}
+:root:not([data-contrast="high"]) .v21-hardware-kicker,:root:not([data-contrast="high"]) .v21-art-note{color:#ffd1e9}:root:not([data-contrast="high"]) .sidebar #connectSerial{background:linear-gradient(135deg,#bd1c70,#7d1248);color:#fff;border:2px solid #ffb5df;box-shadow:0 0 15px #ec489966}
+:root[data-contrast="high"] .v21-device-art{display:none}:root[data-contrast="high"] .v21-ods img{filter:none}
+@media(max-width:1150px){.sidebar .device-card{grid-column:1/-1}.v21-device-art{max-width:260px;margin-inline:auto}}
