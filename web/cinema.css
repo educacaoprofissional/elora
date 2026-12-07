@@ -212,3 +212,14 @@ body > .topbar:has(.v16-compact){gap:16px;padding-bottom:20px}
 :root:not([data-contrast="high"]) .footer-ods{background:transparent;border:0;color:#ffe0f0;box-shadow:none}
 :root:not([data-contrast="high"]) .footer-ods span{color:#ffd1e8}
 .sidebar{position:relative;min-height:0}.sidebar-nav-panel{display:grid;gap:8px}.pager-actions{grid-template-columns:1fr}.sidebar-panel{min-width:0}
+
+/* V25 — camada cinematográfica independente, com notas vetoriais animadas. */
+.elora-motion-field{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:2;isolation:isolate}
+.elora-note{position:absolute;left:var(--x);top:100%;width:var(--s);height:auto;fill:#ffd6ed;opacity:var(--o);filter:drop-shadow(0 0 3px #ff81c7) drop-shadow(0 0 8px #e942a1);animation:elora-rise-v25 var(--d) var(--delay) linear infinite;will-change:transform}
+@keyframes elora-rise-v25{0%{transform:translate3d(0,70px,0) rotate(-15deg);opacity:0}8%{opacity:var(--o)}45%{transform:translate3d(var(--drift),-48vh,0) rotate(10deg)}92%{opacity:var(--o)}100%{transform:translate3d(0,calc(-100vh - 90px),0) rotate(-12deg);opacity:0}}
+/* A faixa institucional permanece acima das partículas; os controles continuam clicáveis. */
+body>.topbar{z-index:3}body>.topbar:has(.v13-brandbar){z-index:1}.v13-brandbar{position:relative;z-index:4}body>.topbar:has(.v13-brandbar){z-index:auto}body>.topbar:has(.v13-brandbar)>.v13-brandbar{z-index:4}
+:root:not([data-contrast="high"]) .cinema-photo{background-image:linear-gradient(90deg,#24071ec9 0%,#35091f99 32%,#35091f25 65%,#35091f08 90%),url('./assets/elora-teclado.webp');background-size:cover,auto 108%;background-position:center,right 4% center}
+:root[data-effects="off"] .elora-motion-field,:root[data-contrast="high"] .elora-motion-field{display:none}
+@media(prefers-reduced-motion:reduce){.elora-motion-field{display:none}}
+@media(max-width:650px){.elora-note:nth-child(n+36){display:none}.elora-note{width:calc(var(--s)*.75)}}
