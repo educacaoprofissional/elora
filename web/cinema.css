@@ -293,3 +293,18 @@ body>.topbar:has(.v13-brandbar)>.v13-brandbar{z-index:4}
 
 /* V30: player visível durante a rolagem, sem cobrir os controles do YouTube. */
 .music-dock.music-open{position:fixed;bottom:12px;right:12px;z-index:9999;width:min(350px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;display:block;margin:0;padding:12px;background:#30091f!important;color:#fff;border:1px solid #e88aba;box-shadow:0 8px 36px #190410aa;border-radius:16px;backdrop-filter:none}.music-open #officialMusic iframe{display:block;width:100%;height:200px;min-height:200px;max-width:none;aspect-ratio:auto;margin:8px 0 0}.music-open #musicStatus{font-size:.75rem;margin:4px 0}.music-open .tool{min-height:36px;font-size:.8rem;padding:5px 9px}.music-open #musicClose{float:right}.music-dock [hidden]{display:none!important}:root[data-contrast="high"] .music-dock.music-open{background:#000!important;color:#fff;border:2px solid #fff}@media(max-width:500px){.music-dock.music-open{width:min(320px,calc(100vw - 16px));right:8px;bottom:8px;padding:8px}}
+
+/* V31 — player integrado ao cabeçalho, sem sobreposição. */
+body>.topbar:has(.v13-brandbar){display:contents}
+body>.topbar:has(.v13-brandbar)>.v13-brandbar{position:relative;z-index:20;box-sizing:border-box}
+body>.topbar:has(.v13-brandbar)>.v16-compact{margin:16px auto 20px;position:relative}
+.v13-brandbar .music-dock:not(.music-open){display:none}
+.v13-brandbar:has(.music-open){display:grid;grid-template-columns:minmax(250px,1fr) minmax(210px,.9fr) 224px;gap:12px;align-items:center;position:sticky!important;top:0;z-index:50!important;padding:10px clamp(12px,2vw,32px)}
+.v13-brandbar:has(.music-open) .brand{min-width:0}.v13-brandbar:has(.music-open) .access-tools{width:100%;min-width:0;justify-content:flex-end}
+.v13-brandbar .music-dock.music-open{position:static;inset:auto;z-index:auto;width:224px;max-width:100%;max-height:none;overflow:visible;padding:8px;margin:0;display:grid;gap:4px;border-radius:12px;box-shadow:none;align-self:center;background:#30091f!important}
+.v13-brandbar .music-dock.music-open>div:first-child{font-size:.7rem;line-height:1.15}.v13-brandbar .music-dock.music-open strong{font-size:.82rem}.v13-brandbar .music-dock.music-open #musicStatus{font-size:.65rem;margin:3px 0}.v13-brandbar .music-dock.music-open .tool{min-height:26px;padding:3px 6px;font-size:.7rem}.v13-brandbar .music-dock.music-open input{width:65px;vertical-align:middle}.v13-brandbar .music-dock.music-open #officialMusic iframe{width:100%;height:200px;min-height:200px;margin:0;border-radius:7px}.v13-brandbar .music-dock.music-open #officialMusic{width:100%}
+#embeddedLab{position:relative;z-index:2;max-width:1600px;margin:0 auto;width:100%}#labFrame{display:block;width:100%;border:0;min-height:600px}#embeddedLab[hidden],.layout[hidden],.v16-compact[hidden]{display:none!important}
+@media(max-width:900px){.v13-brandbar:has(.music-open){grid-template-columns:minmax(0,1fr) 224px;position:relative!important}.v13-brandbar:has(.music-open) .access-tools{grid-column:1;grid-row:2;justify-content:flex-start}.v13-brandbar .music-dock.music-open{grid-column:2;grid-row:1/3}.v13-brandbar:has(.music-open) .elora-signature{font-size:3rem}}
+@media(max-width:560px){.v13-brandbar:has(.music-open){grid-template-columns:1fr}.v13-brandbar:has(.music-open) .access-tools{grid-column:1;grid-row:auto}.v13-brandbar .music-dock.music-open{grid-column:1;grid-row:auto;justify-self:end}}
+:root[data-contrast="high"] .v13-brandbar .music-dock.music-open{background:#000!important;color:#fff;border-color:#fff}
+@media(min-width:901px){body>.topbar:has(.v13-brandbar)>.v13-brandbar:has(.music-open){position:sticky!important;top:0;z-index:10000!important}}
