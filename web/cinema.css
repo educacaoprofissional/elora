@@ -201,3 +201,14 @@ body > .topbar:has(.v16-compact){gap:16px;padding-bottom:20px}
 :root:not([data-contrast="high"]) .v21-hardware-kicker,:root:not([data-contrast="high"]) .v21-art-note{color:#ffd1e9}:root:not([data-contrast="high"]) .sidebar #connectSerial{background:linear-gradient(135deg,#bd1c70,#7d1248);color:#fff;border:2px solid #ffb5df;box-shadow:0 0 15px #ec489966}
 :root[data-contrast="high"] .v21-device-art{display:none}:root[data-contrast="high"] .v21-ods img{filter:none}
 @media(max-width:1150px){.sidebar .device-card{grid-column:1/-1}.v21-device-art{max-width:260px;margin-inline:auto}}
+/* V24: cenário global visível e partículas em camada própria, sem bloquear controles. */
+:root:not([data-contrast="high"]) body > .topbar:has(.v13-brandbar){background:transparent;backdrop-filter:none}
+:root:not([data-contrast="high"]) .topbar > .v16-compact{background:linear-gradient(105deg,#190413d9,#350b28a8 65%,#410c3266)}
+:root:not([data-contrast="high"]) #view-home > .hero{background:linear-gradient(100deg,#23061cd9,#420b3280 58%,#350a292b);backdrop-filter:none}
+:root:not([data-contrast="high"]) .sidebar{background:#29071ed0;backdrop-filter:none}
+#cinemaNotes{position:fixed;inset:0;z-index:2;pointer-events:none;mix-blend-mode:screen}
+:root[data-effects="off"] #cinemaNotes,:root[data-contrast="high"] #cinemaNotes{display:none}
+@media(prefers-reduced-motion:reduce){#cinemaNotes{display:none}}
+:root:not([data-contrast="high"]) .footer-ods{background:transparent;border:0;color:#ffe0f0;box-shadow:none}
+:root:not([data-contrast="high"]) .footer-ods span{color:#ffd1e8}
+.sidebar{position:relative;min-height:0}.sidebar-nav-panel{display:grid;gap:8px}.pager-actions{grid-template-columns:1fr}.sidebar-panel{min-width:0}
