@@ -223,3 +223,11 @@ body>.topbar{z-index:3}body>.topbar:has(.v13-brandbar){z-index:1}.v13-brandbar{p
 :root[data-effects="off"] .elora-motion-field,:root[data-contrast="high"] .elora-motion-field{display:none}
 @media(prefers-reduced-motion:reduce){.elora-motion-field{display:none}}
 @media(max-width:650px){.elora-note:nth-child(n+36){display:none}.elora-note{width:calc(var(--s)*.75)}}
+
+/* V26 — atmosfera inspirada na V7: partículas discretas e movimento suave. */
+.elora-motion-field{z-index:2;mix-blend-mode:screen}
+.elora-note{fill:#ffc9e7;filter:drop-shadow(0 0 3px #ff53ad88);animation-timing-function:linear}
+@keyframes elora-rise-v25{0%{transform:translate3d(0,45px,0) rotate(-6deg);opacity:0}10%{opacity:var(--o)}50%{transform:translate3d(var(--drift),-50vh,0) rotate(7deg)}90%{opacity:var(--o)}100%{transform:translate3d(0,calc(-100vh - 55px),0) rotate(-6deg);opacity:0}}
+/* Keep the institutional strip and readable controls above the decorative field. */
+body>.topbar:has(.v13-brandbar)>.v13-brandbar{z-index:4}
+@media(max-width:650px){.elora-note:nth-child(n+19){display:none}.elora-note{width:calc(var(--s)*.85)}}
