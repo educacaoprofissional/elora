@@ -93,3 +93,16 @@ body > .topbar:has(.v13-brandbar){padding:0 0 24px;gap:24px}
 :root[data-contrast="high"] .v13-brandbar{background:#000;color:#fff}
 .topbar:has(.v13-brandbar) > .v10-header-inspiration{width:calc(100% - 2 * clamp(20px,4vw,60px));flex-basis:calc(100% - 2 * clamp(20px,4vw,60px))}
 @media(max-width:850px){.v13-brandbar{padding:20px;gap:16px}.topbar:has(.v13-brandbar) > .v10-header-inspiration{width:calc(100% - 40px);flex-basis:calc(100% - 40px)}}
+
+/* V14 — homenagem editorial, fundo vinho profundo e reflexão em destaque */
+:root:not([data-contrast="high"]) .topbar > .v10-header-inspiration{background:linear-gradient(112deg,rgba(14,3,13,.96),rgba(35,5,27,.94) 52%,rgba(55,8,37,.84));border:1px solid #db85b77a;box-shadow:0 24px 70px #10020dbc,inset 0 1px 0 #ffd4eb30;backdrop-filter:none}
+:root:not([data-contrast="high"]) .topbar > .v10-header-inspiration::before{background:radial-gradient(ellipse at 85% 20%,#c42b7530,transparent 55%);}
+.v10-header-inspiration .tribute-copy h2{font-family:Georgia,serif;font-size:clamp(2.4rem,4.2vw,4.6rem);line-height:1.08;letter-spacing:-.025em;margin:.35em 0 .45em}
+.v10-header-inspiration .tribute-dedication{font-size:clamp(1.12rem,1.5vw,1.5rem);line-height:1.55;margin:0 0 18px}
+.elora-reflection{position:relative;margin:20px 0 28px;padding:30px 12px 18px 28px;border-left:3px solid #e8a3ca;font-family:Georgia,serif;font-style:italic}
+.elora-reflection::before{content:'“';position:absolute;top:-22px;left:16px;font:normal 6rem/1 Georgia,serif;color:#ed9fc9;opacity:.42;pointer-events:none}
+.v10-header-inspiration .elora-reflection p{font-size:clamp(1.45rem,2.25vw,2.45rem);line-height:1.5;font-weight:400;margin:0;position:relative}
+:root:not([data-contrast="high"]) .v10-header-inspiration .elora-reflection p{color:#fff0f9;text-shadow:0 2px 12px #180413}
+:root:not([data-contrast="high"]) .v10-header-inspiration .tribute-art{box-shadow:0 0 38px #dd51973b,0 18px 45px #11020eb0;border-color:#e7a5cb80}
+:root[data-contrast="high"] .elora-reflection{border-color:currentColor}:root[data-contrast="high"] .elora-reflection::before{color:currentColor;opacity:.65}
+@media(max-width:850px){.v10-header-inspiration .elora-reflection p{font-size:1.45rem}.elora-reflection{padding-left:20px}.v10-header-inspiration .tribute-copy h2{font-size:clamp(2rem,7vw,3rem)}}
