@@ -24,3 +24,7 @@
 .v11-stage-wrap .v9-stage svg{max-height:560px}
 @media(max-width:1100px){.v11-lab-layout{grid-template-columns:1fr}.v11-control-panel .lab-alphabet{grid-template-columns:repeat(7,minmax(0,1fr))}}
 @media(max-width:650px){.v11-control-panel .v9-readout{grid-template-columns:1fr}.v11-control-panel .lab-alphabet{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+
+/* V22 — rodapé e pequenos ajustes visuais do laboratório */
+.lab-main .footer.elora-footer{margin-top:34px}

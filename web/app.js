@@ -21,6 +21,7 @@ let fontScale = Number(localStorage.getItem("brailleUpFontScale") || 1);
 let highContrast = localStorage.getItem("brailleUpHighContrast") === "true";
 let attempts = Number(localStorage.getItem("brailleUpAttempts") || 0);
 let correct = Number(localStorage.getItem("brailleUpCorrect") || 0);
+const viewOrder = ["home","letters","words","phrases","free","progress"];
 
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
@@ -64,6 +65,21 @@ function renderBraille(container, letter){
   });
   container.setAttribute("aria-label", active.length ? `Letra ${letter}. Pontos ${active.join(", ")}.` : "Nenhum ponto ativo.");
 }
+function updatePager(){
+  const indicator = document.getElementById("pageIndicator");
+  const prevBtn = document.getElementById("prevView");
+  const nextBtn = document.getElementById("nextView");
+  const idx = viewOrder.indexOf(currentView);
+  const labels = {home:"Início",letters:"Aprender letras",words:"Palavras",phrases:"Frases",free:"Digitação livre",progress:"Progresso"};
+  if(indicator) indicator.textContent = `Página ${idx+1} de ${viewOrder.length} · ${labels[currentView] || currentView}`;
+  if(prevBtn) prevBtn.disabled = idx <= 0;
+  if(nextBtn) nextBtn.disabled = idx >= viewOrder.length - 1;
+}
+function goRelative(step){
+  const idx = viewOrder.indexOf(currentView);
+  const next = viewOrder[idx + step];
+  if(next) showView(next);
+}
 function showView(name){
   currentView=name;
   $$(".view").forEach(v=>v.classList.remove("active"));
@@ -79,6 +95,7 @@ function showView(name){
     setTimeout(()=> (name==="words"?$("#wordAnswer"):$("#phraseAnswer")).focus(),0);
   }
   if(name==="progress") updateProgress();
+  updatePager();
 }
 function announceLetter(letter){
   selectedLetter=letter;
@@ -293,6 +310,8 @@ document.addEventListener("DOMContentLoaded",()=>{
 
   $$(".nav-btn").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.view)));
   $$("[data-go]").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.go)));
+  document.getElementById("prevView")?.addEventListener("click",()=>goRelative(-1));
+  document.getElementById("nextView")?.addEventListener("click",()=>goRelative(1));
   $("#orientation").addEventListener("click",()=>speak("Bem-vindo ao Elora. Você pode aprender letras, praticar palavras, praticar frases curtas ou usar a digitação livre."));
   $("#readMessage").addEventListener("click",()=>speak($("#messageText").textContent));
 
@@ -342,6 +361,7 @@ document.addEventListener("DOMContentLoaded",()=>{
   });
 
   updateProgress();
+  updatePager();
 });
 
 if("serial" in navigator){

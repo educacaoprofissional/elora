@@ -31,7 +31,7 @@
 <button aria-pressed="false" class="tool" id="cinemaMusic" type="button">♫ Música</button></div>
 </div>
 <section aria-labelledby="inspiration-title" class="inspiration tribute-v5 v10-header-inspiration v15-reflection v16-compact">
-
+<div aria-hidden="true" class="floating-notes-set"><span class="float-note n1">♪</span><span class="float-note n2">♫</span><span class="float-note n3">♩</span><span class="float-note n4">⠿</span><span class="float-note n5">⠓</span><span class="float-note n6">♪</span></div>
 <div class="tribute-copy"><div class="v16-editorial"><p class="section-kicker">A inspiração por trás do projeto</p><h2 id="inspiration-title">A melodia que nos inspira</h2><p class="tribute-dedication">Elora inspira este projeto de tecnologia assistiva.</p><blockquote class="elora-reflection"><p>Assim como cada nota cria caminhos na música, cada ponto Braille abre novas possibilidades de autonomia, aprendizagem e inclusão.</p></blockquote></div><div class="v16-musical"><p class="tribute-song"><strong>Let It Be — The Beatles</strong></p><button aria-controls="officialMusic" aria-pressed="false" class="btn tribute-play" id="loadOfficialMusic" type="button">▶ Ouvir música</button><p class="cinema-music-note">Reprodução contínua em volume suave (15%), quando ativada. Pausa durante as orientações faladas.</p><p class="music-credit"><a href="https://www.youtube.com/watch?v=QDYfEBY9NM4" rel="noopener noreferrer" target="_blank">Abrir faixa oficial em nova aba</a></p></div></div>
 </section>
 </header>
@@ -46,14 +46,16 @@
 <button class="btn secondary full" disabled="" id="testHardware" type="button">Testar 6 canais (sem carga)</button>
 <details class="serial-details"><summary>Mensagens do Arduino</summary><pre aria-label="Registros da comunicação serial" id="serialLog"></pre></details>
 </section>
+<section class="sidebar-group" aria-labelledby="sidebar-nav-title"><p class="sidebar-title" id="sidebar-nav-title">Navegação da plataforma</p>
 <button aria-current="page" class="nav-btn current" data-view="home"><span>⌂</span> Início</button>
 <button class="nav-btn" data-view="letters"><span>A</span> Aprender letras</button>
 <button class="nav-btn" data-view="words"><span>ABC</span> Palavras</button>
 <button class="nav-btn" data-view="phrases"><span>≡</span> Frases</button>
 <button class="nav-btn" data-view="free"><span>⌨</span> Digitação livre</button>
-<a class="nav-link" href="./laboratorio/">✦ Laboratório virtual</a>
 <button class="nav-btn" data-view="progress"><span>★</span> Progresso</button>
-
+<a class="nav-link" href="./laboratorio/">✦ Laboratório virtual</a>
+</section>
+<section class="sidebar-group sidebar-pager" aria-labelledby="pager-title"><p class="sidebar-title" id="pager-title">Avançar ou voltar</p><p class="pager-indicator" id="pageIndicator">Página 1 de 6 · Início</p><div class="pager-actions"><button class="pager-btn" id="prevView" type="button">← Página anterior</button><button class="pager-btn primary" id="nextView" type="button">Próxima página →</button></div></section>
 </nav>
 <main class="main" id="conteudo" tabindex="-1">
 <section aria-atomic="true" aria-live="polite" class="live-message" id="liveMessage">
@@ -225,7 +227,7 @@
 <button class="btn danger" id="resetProgress" type="button">Zerar progresso</button>
 </div>
 </section>
-<section aria-label="Player musical" class="music-dock"><div><strong>♫ Let It Be — The Beatles</strong><p id="musicStatus" role="status">Ative a música para ouvir em volume suave.</p><button aria-pressed="false" class="tool" id="musicToggle" type="button">▶ Ativar música</button> <label for="musicVolume">Volume</label> <input id="musicVolume" max="100" min="0" type="range" value="15"/></div><div class="cinema-player" id="officialMusic"></div></section><footer aria-label="Créditos do projeto" class="footer elora-footer"><p><strong>ELORA</strong> · Tecnologia assistiva · ODS 4 · 2026</p><p>Idealização, desenvolvimento tecnológico e orientação: <strong>Profa. Me. Mônica de Souza Oliveira do Nascimento</strong></p><p>Participação discente: Carlos Eduardo Oliveira França da Silva</p><p>Curso Técnico em Desenvolvimento de Sistemas · E.E. Prof. Luiz Gonzaga de Camargo Fleury</p></footer>
+<section aria-label="Player musical" class="music-dock"><div><strong>♫ Let It Be — The Beatles</strong><p id="musicStatus" role="status">Ative a música para ouvir em volume suave.</p><button aria-pressed="false" class="tool" id="musicToggle" type="button">▶ Ativar música</button> <label for="musicVolume">Volume</label> <input id="musicVolume" max="100" min="0" type="range" value="15"/></div><div class="cinema-player" id="officialMusic"></div></section><footer aria-label="Créditos do projeto" class="footer elora-footer"><div class="footer-brand"><img src="./assets/ods4.webp" alt="ODS 4 — Educação de Qualidade" width="84" height="104"/><p class="footer-ods-text"><strong>ODS 4</strong><span>Educação de Qualidade</span></p></div><div class="footer-copy"><p><strong>ELORA</strong> · Tecnologia assistiva · ODS 4 · 2026</p><p>Idealização, desenvolvimento tecnológico e orientação: <strong>Profa. Me. Mônica de Souza Oliveira do Nascimento</strong></p><p>Participação discente: Carlos Eduardo Oliveira França da Silva</p><p>Curso Técnico em Desenvolvimento de Sistemas · E.E. Prof. Luiz Gonzaga de Camargo Fleury</p></div></footer>
 </main>
 </div>
 <script src="./app.js"></script>
