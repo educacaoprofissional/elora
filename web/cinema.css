@@ -284,3 +284,9 @@ body>.topbar:has(.v13-brandbar)>.v13-brandbar{z-index:4}
 #heroBraille .braille-dot{width:var(--hero-dot);height:var(--hero-dot);font-size:1.65rem}
 .hero-cell{min-width:0}
 @media(max-width:600px){#heroBraille{--hero-dot:clamp(62px,17vw,80px);gap:16px 22px;padding:20px}#heroBraille .braille-dot{font-size:1.45rem}}
+/* V29 — retorno e créditos legais; nenhuma alteração nas animações existentes */
+.v29-home{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin:0 0 16px;padding:9px 18px;font-size:.95rem;text-decoration:none;border:1px solid #e88aba;border-radius:12px;background:#63143f;color:#fff0fa;font-weight:800}
+.v29-home:hover{background:#92285e;color:white}
+.v29-rights{margin-top:15px;text-align:left;font-size:.85rem;line-height:1.6;border-top:1px solid #b66b96;padding-top:12px;overflow-wrap:anywhere}
+.v29-rights summary{cursor:pointer;font-weight:800;text-align:center}.v29-rights a{color:inherit;text-decoration:underline}.v29-rights p{margin:10px 0}
+:root[data-contrast="high"] .v29-home{color:#000;background:#fff;border:2px solid #000}
