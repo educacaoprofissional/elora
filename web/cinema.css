@@ -74,3 +74,14 @@
 .device-card .btn.full{box-shadow:0 12px 24px rgba(17,3,13,.26)}
 .device-card summary{cursor:pointer;color:#fff}
 
+
+/* V12 — cenário animado visível também atrás da homenagem */
+:root:not([data-contrast="high"]) body > .topbar:has(.v10-header-inspiration){background:transparent;backdrop-filter:none;box-shadow:none;isolation:isolate;border-bottom:1px solid #ef8abd66}
+:root:not([data-contrast="high"]) .topbar:has(.v10-header-inspiration)::after{background:linear-gradient(180deg,#21051930,transparent 55%)}
+:root:not([data-contrast="high"]) .topbar > .v10-header-inspiration{background:linear-gradient(105deg,#26071e77,#6a10452b 65%,#35091f15);backdrop-filter:none;box-shadow:0 16px 55px #16041655,inset 0 0 24px #f16bac12;border:1px solid #f7b5d977}
+:root:not([data-contrast="high"]) .topbar > .v10-header-inspiration::before{background:linear-gradient(90deg,#22051766,transparent 75%)}
+:root:not([data-contrast="high"]) .v10-header-inspiration .tribute-copy{text-shadow:0 2px 6px #190310,0 0 16px #190310}
+:root:not([data-contrast="high"]) .v10-header-inspiration .tribute-art{box-shadow:0 0 35px #ec67b044;background:transparent}
+:root[data-contrast="high"] .topbar > .v10-header-inspiration::before,:root[data-contrast="high"] .topbar::after{display:none}
+:root[data-contrast="high"] .v10-header-inspiration .tribute-copy p,:root[data-contrast="high"] .v10-header-inspiration .music-credit a{color:#000;text-shadow:none}
+:root[data-contrast="high"] .v10-header-inspiration .tribute-copy h2{text-shadow:none}
