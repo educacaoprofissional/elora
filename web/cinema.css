@@ -153,3 +153,23 @@ body > .topbar:has(.v16-compact){gap:16px;padding-bottom:20px}
 :root[data-contrast="high"] .elora-luminous svg{color:#fff;filter:none}
 .topbar .brand > div:last-child{min-width:0}
 @media(max-width:600px){.topbar .elora-luminous{font-size:2.1rem}.elora-luminous svg{max-width:100%}}
+
+/* V18 — assinatura clássica e faixa superior compacta, em ambos os ambientes. */
+.v13-brandbar, body > .topbar:not(:has(.v13-brandbar)) {
+ display:flex; flex-wrap:nowrap; align-items:center; justify-content:space-between;
+ gap:clamp(12px,2vw,28px); padding:clamp(12px,1.3vw,20px) clamp(18px,3vw,48px);
+}
+.topbar .brand{flex:0 1 auto;min-width:0;gap:clamp(12px,1.4vw,20px)}
+.topbar .brand > div:last-child{min-width:0}
+.topbar .elora-signature{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;letter-spacing:-.035em;font-size:clamp(3rem,4.6vw,5.3rem);line-height:1.02;margin:0;color:#fff0fa}
+:root:not([data-contrast="high"]) .topbar .elora-signature{text-shadow:0 0 13px #f677bd99,0 0 28px #d6388977}
+.topbar .eyebrow{font-size:.69rem;line-height:1.3;margin:0 0 3px;letter-spacing:.075em}
+.topbar .tagline{font-size:.86rem;line-height:1.35;margin:4px 0 0;max-width:36ch}
+.topbar .logo-braille{display:grid;flex:0 0 auto;width:48px;height:68px;grid-template-columns:repeat(2,15px);grid-template-rows:repeat(3,15px);gap:6px;background:transparent;border-radius:0;transform:skewX(-9deg)}
+:root:not([data-contrast="high"]) .topbar .logo-braille i{width:15px;height:15px;background:#fff0fa;box-shadow:0 0 11px #f383c4,0 0 22px #ed429b66}
+.topbar .access-tools{width:auto;flex:1 1 450px;min-width:0;justify-content:flex-end;align-items:center;gap:7px}
+.topbar .access-tools .tool{font-size:.88rem;min-height:44px;padding:8px 12px;border-width:2px;border-radius:10px;white-space:nowrap;line-height:1.25}
+:root[data-contrast="high"] .topbar .elora-signature{color:#fff;text-shadow:none}
+:root[data-contrast="high"] .topbar .logo-braille i{background:#fff;width:15px;height:15px}
+@media(max-width:900px){.v13-brandbar,body > .topbar:not(:has(.v13-brandbar)){flex-wrap:wrap;gap:12px;padding:14px 20px}.topbar .access-tools{flex:1 1 100%;justify-content:flex-start}.topbar .elora-signature{font-size:3.4rem}}
+@media(max-width:480px){.topbar .elora-signature{font-size:2.8rem}.topbar .access-tools .tool{white-space:normal;max-width:100%;padding:8px 10px}.topbar .logo-braille{width:40px}.topbar .eyebrow{font-size:.62rem}}
